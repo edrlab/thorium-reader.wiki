@@ -8,7 +8,8 @@ Note to developers: [this PR](https://github.com/readium/readium-desktop/pull/95
 * `CTRL` + `F11` (`ToggleReaderFullscreen`): in reader window, toggle fullscreen
 * `CTRL` + `i` (`OpenReaderInfo`): in reader window, publication info popup modal dialog (may be used in future Thorium version for similar feature in library window)
 * `CTRL` + `w` (`CloseReader`): in reader window, closes the window and returns to the library view.
-* `CTRL` + `f` (`FocusSearch`): in library window, moves the keyboard focus to the search input text of local bookshelf or OPDS feed (may be used in future Thorium version for similar feature in reader window)
+* `CTRL` + `f` (`FocusSearch`): in library window, moves the keyboard focus to the search text input of local bookshelf or OPDS feed
+* `CTRL` + `f` (`FocusSearch`): in reader window, moves the keyboard focus to the publication-wide search text input
 * `CTRL` + `left` or `right` (`NavigatePreviousOPDSPage` / `NavigateNextOPDSPage`): in library window for OPDS feeds, activates the previous or next pagination links
 * `CTRL` + `comma` or `period` (`NavigatePreviousOPDSPageAlt` / `NavigateNextOPDSPageAlt`): same as above (alternative keyboard shortcut)
 * `CTRL` + `SHIFT` + `ALT` (except on MacOS) + `left` or `right` (`NavigatePreviousChapter` / `NavigateNextChapter`): in reader window, move to previous or next "chapter" (spine item in the reading order of the publication). Note that the keyboard focus is automatically moved to the "main" area landmark, which is immediately before the frame that displays publication content (just like when following / activating a link in the table of contents).
