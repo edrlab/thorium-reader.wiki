@@ -10,6 +10,8 @@ Note to developers: [this PR](https://github.com/readium/readium-desktop/pull/95
 * `CTRL` + `w` (`CloseReader`): in reader window, closes the window and returns to the library view.
 * `CTRL` + `f` (`FocusSearch`): in library window, moves the keyboard focus to the search text input of local bookshelf or OPDS feed
 * `CTRL` + `f` (`FocusSearch`): in reader window, moves the keyboard focus to the publication-wide search text input
+* `SHIFT` (optional) + `F3` (`SearchPrevious` / `SearchNext`): in reader window, when the publication-wide search text input is open, finds the previous / next match
+* `SHIFT` (optional) + `CTRL` + `G` (`SearchPreviousAlt` / `SearchNextAlt`): same as above (alternative keyboard shortcut)
 * `CTRL` + `left` or `right` (`NavigatePreviousOPDSPage` / `NavigateNextOPDSPage`): in library window for OPDS feeds, activates the previous or next pagination links
 * `CTRL` + `comma` or `period` (`NavigatePreviousOPDSPageAlt` / `NavigateNextOPDSPageAlt`): same as above (alternative keyboard shortcut)
 * `CTRL` + `SHIFT` + `ALT` (except on MacOS) + `left` or `right` (`NavigatePreviousChapter` / `NavigateNextChapter`): in reader window, move to previous or next "chapter" (spine item in the reading order of the publication). Note that the keyboard focus is automatically moved to the "main" area landmark, which is immediately before the frame that displays publication content (just like when following / activating a link in the table of contents).
