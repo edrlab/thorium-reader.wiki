@@ -3,6 +3,7 @@ Note to developers: [this PR](https://github.com/readium/readium-desktop/pull/95
 * `CTRL` + `F10` (`FocusMain`): in reader and library windows, moves the keyboard focus to the "main" area landmark (in the reader view, this is immediately before the frame that displays publication content)
 * `CTRL` + `t` (`FocusToolbar`): in reader and library windows, moves the keyboard focus to the top horizontal toolbar, immediately before the "skip" link (which itself moves focus to the "main" area landmark)
 * `CTRL` + `n` (`FocusReaderNavigation`): in reader window, moves the keyboard focus to the navigation panel (table of contents, bookmarks, etc.)
+* `SHIFT` + `CTRL` + `p` (`FocusGotoPage`): in reader window, moves the keyboard focus to the "goto page" section in the navigation panel
 * `CTRL` + `s` (`FocusReaderSettings`): in reader window, moves the keyboard focus to the settings panel (user preferences for displaying publication content)
 * `CTRL` + `b` (`ToggleBookmark`): in reader window, toggle bookmark (a notification is produced so that screen readers announce the change)
 * `CTRL` + `F11` (`ToggleReaderFullscreen`): in reader window, toggle fullscreen
