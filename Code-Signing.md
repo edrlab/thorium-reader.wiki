@@ -8,7 +8,7 @@ Extended Validation (EV) Code Signing Certificate
 
 # Windows
 
-* Electron Builder (`npm run package:win`) will not sign the generated `Thorium.exe`, `signtool.exe` must be invoked separately as an additional manual build step.
+* Electron Builder (`npm run package:win`) will not sign the generated `Thorium.exe` ( `CSC_IDENTITY_AUTO_DISCOVERY` is `false`), `signtool.exe` must be invoked separately as an additional manual build step https://github.com/edrlab/thorium-reader/blob/390356ea03cb10ce1fd8a34567fb5659bcf1e770/package.json#L53-L54
 * https://secure.ssl.com/user_session/new
 * Hardware Token (USB-A) contains private key https://www.yubico.com/products/yubikey-fips/
 * USB token must be unlocked using PIN https://www.ssl.com/how-to/access-your-yubikey-fips-pin-and-puk/
