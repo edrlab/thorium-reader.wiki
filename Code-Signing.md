@@ -1,0 +1,25 @@
+Extended Validation (EV) Code Signing Certificate
+
+# MacOS
+
+* https://developer.apple.com/account/resources/certificates/list
+* Shell ENV for Electron Builder (`npm run package:mac`): `CSC_IDENTITY_AUTO_DISCOVERY` (`false`), `APPLEIDTEAM` (`327YA3JNGT`), `CSC_NAME` (`European Digital Reading Lab (327YA3JNGT)`), `APPLEID` (developer email), `APPLEIDPASS` (Apple-generated ad-hoc password, or `@keychain:xxx`)
+* _Notarization_ https://github.com/edrlab/thorium-reader/blob/390356ea03cb10ce1fd8a34567fb5659bcf1e770/scripts/notarize.js#L1-L18 and https://github.com/edrlab/thorium-reader/blob/390356ea03cb10ce1fd8a34567fb5659bcf1e770/package.json#L107-L123 and https://github.com/edrlab/thorium-reader/blob/390356ea03cb10ce1fd8a34567fb5659bcf1e770/package.json#L59
+
+# Windows
+
+* Electron Builder (`npm run package:win`) will not sign the generated `Thorium.exe`, `signtool.exe` must be invoked separately as an additional manual build step.
+* https://secure.ssl.com/user_session/new
+* Hardware Token (USB-A) contains private key https://www.yubico.com/products/yubikey-fips/
+* USB token must be unlocked using PIN https://www.ssl.com/how-to/access-your-yubikey-fips-pin-and-puk/
+* Software app to manage certificates etc. (optional): https://www.ssl.com/ssl-manager/
+* `signtool.exe` instructions: https://www.ssl.com/how-to/using-your-code-signing-certificate/
+* `C:\Program Files (x86)\Windows Kits\10\bin\10.0.17763.0\x64\signtool.exe`
+* Note that this procedure has been tested on a Windows 10 Pro VirtualBox Virtual Machine. The USB device is initially acquired by the host MacOS, so it is initially “busy” and cannot be used from the VM guest WindowsOS. Solution: add a USB “filter” in VirtualBox (easy via the USB menu).
+* `C:\Program Files (x86)\Windows 
+Kits\10\bin\10.0.17763.0\x64
+.\signtool.exe sign /fd sha256 /tr http://ts.ssl.com /td sha256 /a /n "European Digital Reading Lab" "C:\Users\ME\PATH\TO\Thorium Setup 1.6.0.exe"` => `Done Adding Additional Store - Successfully signed`
+
+# Linux
+
+* N/A
