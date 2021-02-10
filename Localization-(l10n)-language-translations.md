@@ -21,8 +21,11 @@ Pull Requests:
 
 Contributors:
 
-* https://github.com/maitreya2019 (merged PR)
-* https://github.com/cary-rowen (potential)
+* https://github.com/maitreya2019
+
+Potential contributors:
+
+* https://github.com/cary-rowen (see https://github.com/edrlab/thorium-reader/pull/1371#issuecomment-776858894 )
 
 Pull Requests:
 
