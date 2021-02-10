@@ -4,6 +4,14 @@ See Laurent's Pull Request:
 
 * https://github.com/edrlab/thorium-reader/pull/1371
 
+# English
+
+(in house)
+
+# French
+
+(in house)
+
 # Portuguese
 
 Contributors:
