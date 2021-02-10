@@ -17,6 +17,17 @@ Pull Requests:
 * https://github.com/edrlab/thorium-reader/pull/1353
 * https://github.com/edrlab/thorium-reader/pull/957
 
+# German
+
+Contributors:
+
+* https://github.com/tofi86
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/830
+* https://github.com/edrlab/thorium-reader/pull/136
+
 # Chinese
 
 Contributors:
