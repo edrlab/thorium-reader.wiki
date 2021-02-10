@@ -4,6 +4,18 @@ See Laurent's Pull Request:
 
 * https://github.com/edrlab/thorium-reader/pull/1371
 
+# Japanese
+
+Contributors:
+
+* https://github.com/peaceroad
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1344
+* https://github.com/edrlab/thorium-reader/pull/1099
+* https://github.com/edrlab/thorium-reader/pull/1034
+
 # Dutch
 
 Contributors:
