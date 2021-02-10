@@ -8,6 +8,7 @@ See Laurent's Pull Request:
 
 Contributors:
 
+* https://github.com/horus68
 * https://github.com/milliet
 
 Pull Requests:
