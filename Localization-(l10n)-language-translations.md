@@ -4,6 +4,16 @@ See Laurent's Pull Request:
 
 * https://github.com/edrlab/thorium-reader/pull/1371
 
+# Dutch
+
+Contributors:
+
+* https://github.com/panaC
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/989
+
 # Spanish
 
 Contributors:
