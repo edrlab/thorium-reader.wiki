@@ -4,8 +4,17 @@ See Laurent's Pull Request:
 
 * https://github.com/edrlab/thorium-reader/pull/1371
 
-# Lithuanian
+# Russian
 
+Contributors:
+
+* https://github.com/Modeo147
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1287
+
+# Lithuanian
 
 Contributors:
 
