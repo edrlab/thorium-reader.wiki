@@ -1,0 +1,30 @@
+# Automatic translation
+
+See Laurent's Pull Request:
+
+* https://github.com/edrlab/thorium-reader/pull/1371
+
+# Spanish
+
+Contributors:
+
+* https://github.com/nvdaes
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1074
+* https://github.com/edrlab/thorium-reader/pull/1232
+* https://github.com/edrlab/thorium-reader/pull/1353
+* https://github.com/edrlab/thorium-reader/pull/957
+
+# Chinese
+
+Contributors:
+
+* https://github.com/maitreya2019 (merged PR)
+* https://github.com/cary-rowen (potential)
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1271
+
