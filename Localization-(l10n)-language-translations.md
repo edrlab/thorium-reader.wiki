@@ -28,6 +28,16 @@ Pull Requests:
 * https://github.com/edrlab/thorium-reader/pull/830
 * https://github.com/edrlab/thorium-reader/pull/136
 
+# Finnish
+
+Contributors:
+
+* https://github.com/terhol-celia
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1362
+
 # Chinese
 
 Contributors:
