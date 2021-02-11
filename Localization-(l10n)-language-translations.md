@@ -61,6 +61,7 @@ Contributors:
 
 Pull Requests:
 
+* https://github.com/edrlab/thorium-reader/pull/1372
 * https://github.com/edrlab/thorium-reader/pull/1344
 * https://github.com/edrlab/thorium-reader/pull/1099
 * https://github.com/edrlab/thorium-reader/pull/1034
