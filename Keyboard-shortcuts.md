@@ -19,6 +19,7 @@ Note to developers: [this PR](https://github.com/readium/readium-desktop/pull/95
 * `CTRL` + `page down` or `page up` (`NavigatePreviousChapterAlt` / `NavigateNextChapterAlt`): same as above (alternative keyboard shortcut)
 * `left` or `right` (`NavigatePreviousPage` / `NavigateNextPage`): in reader window, move to previous or next "page" (or scroll unit, if pagination is disabled)
 * `CTRL` + `comma` or `period` (`NavigatePreviousPageAlt` / `NavigateNextPageAlt`): same as above (alternative keyboard shortcut)
+* `CTRL` + `Home` or `End` (`NavigateToBegin` / `NavigateToEnd`): in reader window, goes to the beginning or the end of the publication
 * `CTRL` + `1` (`AudioPrevious`): in reader window, calls the "previous" command for audio (TTS or EPUB3 Media Overlays readaloud, or "rewind" for audiobooks)
 * `CTRL` + `2` (`AudioPlayPause`): in reader window, calls the "play" or "pause" toggle commands for audio (TTS or EPUB3 Media Overlays readaloud)
 * `CTRL` + `3` (`AudioNext`): in reader window, calls the "next" command for audio (TTS or EPUB3 Media Overlays readaloud, or "forward" for audiobooks)
