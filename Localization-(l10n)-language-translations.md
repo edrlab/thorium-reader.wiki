@@ -123,4 +123,14 @@ Potential contributors:
 Pull Requests:
 
 * https://github.com/edrlab/thorium-reader/pull/1271
+* https://github.com/edrlab/thorium-reader/pull/1457
 
+# Korean
+
+Contributors:
+
+* https://github.com/?? (email contribution)
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1434
