@@ -32,7 +32,7 @@ Let's assume that the `develop` branch of package `r2-xxx-js` has evolved since 
 
 * `cd r2-xxx-js`
 * edit `package.json` and `package-lock.json` to bump the version field.
-* edit `CHANGELOG.md` by duplicating the latest release section (make sure to update all link that contain version tags)
+* edit `CHANGELOG.md` by duplicating the latest release section (make sure to update all links that contain version tags)
 * make sure to use the latest dependencies (tip: `npm update r2-utils-js r2-lcp-js r2-shared-js r2-opds-js r2-streamer-js r2-navigator-js && git --no-pager diff`)
 * make sure everything builds correctly (`npm run build:all`)
 * save work locally and on the server (`develop` branch): `git commit -a -m "va.b.c" && git push` (change `va.b.c` to the actual version)
@@ -45,3 +45,10 @@ git tag -a "va.b.c" develop -m "tag va.b.c" \
 && git tag --list --format='%(refname)   %(taggerdate)'
 ```
 * move into the "dist" folder: `cd ../r2-xxx-js-dist && git tag --list`, and redo the release tag command (above bullet point)
+
+The above procedure can be repeated for the entire ordered sequence of packages, typically when updating NPM dependencies and refreshing the `package-lock.json` of each project. The recommended utility is `ncu` "NPM Check Updates" ( https://www.npmjs.com/package/npm-check-updates ), which indicates via the command line which dependencies are out of date (watch out for those major semantic versioning increments which can break the build!). Typical workflow:
+
+* `ncu` (to have an overview of minor / major updates)
+* `npm update` (to perform the minor updates). This should update both `package.json` and `package-lock.json`
+* `rm -rf node_modules && rm package-lock.json && npm install` (to create a clean NPM lockfile)
+* `npm run build:all` (+ tests, if any, to make sure everything still works with the updated package dependencies)
