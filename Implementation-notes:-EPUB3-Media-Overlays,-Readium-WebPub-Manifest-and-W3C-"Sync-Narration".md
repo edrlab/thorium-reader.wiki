@@ -31,7 +31,6 @@ Step-by-step instructions to easily convert EPUB3 Media Overlays to RWPM “sync
     ...
     {
       "type": "application/xhtml+xml",
-      "duration": 860.5,
       "alternate": [
         {
           "type": "application/vnd.syncnarr+json",
@@ -43,7 +42,6 @@ Step-by-step instructions to easily convert EPUB3 Media Overlays to RWPM “sync
     },
     {
       "type": "application/xhtml+xml",
-      "duration": 543,
       "alternate": [
         {
           "type": "application/vnd.syncnarr+json",
