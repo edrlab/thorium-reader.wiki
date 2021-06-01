@@ -108,7 +108,7 @@ You can easily test this using the `r2-streamer-js` CLI:
 * `cp /PATH/TO/moby-dick-mo.epub ./misc/epubs`
 * `npm run server-debug ./misc/epubs`
 
-Open web browser at https://127.0.0.1:3000 (or whatever the console shows)
+Open web browser at `https://127.0.0.1:3000` (or whatever the console shows)
 Click on the `moby-dick-mo.epub` link, and then click on the `./manifest.json/show/all` link to visualise the RWPM.
 
 You will notice with both `r2-shared-js` and `r2-streamer-js` CLI utilities that in addition to RWPM `link` `alternate`, there is also a `properties` field in the data structure. This is the legacy mechanism, only generated for backwards-compatiblity, not actually used anymore (because alternate takes precedence)
