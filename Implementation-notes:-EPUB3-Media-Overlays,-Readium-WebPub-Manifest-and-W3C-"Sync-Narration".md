@@ -131,7 +131,7 @@ Example:
     },
 ```
 
-You will also notice the redundant `duration` property, on both the “root” RWPM link in the `readingOrder` (aka spine), and also in the `alternate` link. If I remember correctly, the order of precedence is also `alternate` first, and the “root” `link` `duration` is mostly here for backwards-compatibility (based on the old RWPM data model which used `properties` on the “root” link, before we migrated to a JSON syntax that aligns more with the W3C Sync Media / Narration draft, using `link` `alternate`).
+You will also notice the redundant `duration` property, on both the “root” RWPM link in the `readingOrder` (aka spine), and also in the `alternate` link. If I remember correctly, the order of precedence is also `alternate` first, and the “root” `link` `duration` is mostly here for backwards-compatibility (based on the old RWPM data model which used `properties` on the “root” `link`, before we migrated to a JSON syntax that aligns more with the W3C Sync Media / Narration draft, using `link` `alternate`).
 
 Finally, note the RWPM `metadata`:
 ```json
