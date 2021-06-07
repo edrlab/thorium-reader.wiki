@@ -23,6 +23,17 @@ Pull Requests:
 
 * https://github.com/edrlab/thorium-reader/pull/1141
 
+# Swedish
+
+Contributors:
+
+* https://github.com/martinpub
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1491
+* https://github.com/edrlab/thorium-reader/pull/1500
+
 # Russian
 
 Contributors:
