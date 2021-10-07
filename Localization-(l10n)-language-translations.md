@@ -154,3 +154,13 @@ Contributors:
 Pull Requests:
 
 * https://github.com/edrlab/thorium-reader/pull/1434
+
+# Georgian
+
+Contributors:
+
+* https://github.com/georgegach
+
+Pull Requests:
+
+https://github.com/edrlab/thorium-reader/pull/1557
