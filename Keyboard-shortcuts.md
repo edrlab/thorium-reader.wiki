@@ -1,5 +1,7 @@
 Note to developers: [this PR](https://github.com/readium/readium-desktop/pull/958) introduced support for configurable keyboard shortcuts in Thorium.
 
+TIP: holding the SHIFT + ALT modifier keys together while pressing enter or mouse-clicking to activate links in the slide-out modal navigation pane keeps the user interface panel open (e.g. table of contents, landmarks, bookmarks, "go to page" button, etc.)
+
 * `CTRL` + `F10` (`FocusMain`): in reader and library windows, moves the keyboard focus to the "main" area landmark (in the reader view, this is immediately before the frame that displays publication content)
 * `CTRL` + `t` (`FocusToolbar`): in reader and library windows, moves the keyboard focus to the top horizontal toolbar, immediately before the "skip" link (which itself moves focus to the "main" area landmark)
 * `CTRL` + `n` (`FocusReaderNavigation`): in reader window, moves the keyboard focus to the navigation panel (table of contents, bookmarks, etc.)
