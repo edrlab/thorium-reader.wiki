@@ -106,7 +106,7 @@ Pull Requests:
 Contributors:
 
 * https://github.com/nvdaes
-* https://github.com/HadrienGardeur
+* https://github.com/HadrienGardeur (on behalf of Libranda)
 
 Pull Requests:
 
