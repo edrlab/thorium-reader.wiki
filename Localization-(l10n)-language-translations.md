@@ -32,6 +32,7 @@ Pull Requests:
 
 * https://github.com/edrlab/thorium-reader/pull/1141
 * https://github.com/edrlab/thorium-reader/pull/1653
+* https://github.com/edrlab/thorium-reader/pull/1672
 
 # Swedish
 
@@ -88,6 +89,7 @@ Pull Requests:
 * https://github.com/edrlab/thorium-reader/pull/1344
 * https://github.com/edrlab/thorium-reader/pull/1099
 * https://github.com/edrlab/thorium-reader/pull/1034
+* https://github.com/edrlab/thorium-reader/pull/1661
 
 # Dutch
 
@@ -104,6 +106,7 @@ Pull Requests:
 Contributors:
 
 * https://github.com/nvdaes
+* https://github.com/HadrienGardeur
 
 Pull Requests:
 
@@ -112,6 +115,7 @@ Pull Requests:
 * https://github.com/edrlab/thorium-reader/pull/1353
 * https://github.com/edrlab/thorium-reader/pull/957
 * https://github.com/edrlab/thorium-reader/pull/1652
+* https://github.com/edrlab/thorium-reader/pull/1668
 
 # German
 
@@ -140,14 +144,13 @@ Contributors:
 
 * https://github.com/maitreya2019
 
-Potential contributors:
-
-* https://github.com/cary-rowen (see https://github.com/edrlab/thorium-reader/pull/1371#issuecomment-776858894 )
+* https://github.com/cary-rowen (see https://github.com/edrlab/thorium-reader/discussions/1663 )
 
 Pull Requests:
 
 * https://github.com/edrlab/thorium-reader/pull/1271
 * https://github.com/edrlab/thorium-reader/pull/1457
+* https://github.com/edrlab/thorium-reader/pull/1665
 
 # Korean
 
@@ -168,3 +171,33 @@ Contributors:
 Pull Requests:
 
 https://github.com/edrlab/thorium-reader/pull/1557
+
+# Catalan
+
+Contributors:
+
+* https://github.com/HadrienGardeur (on behalf of Libranda)
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1669
+
+# Galician
+
+Contributors:
+
+* https://github.com/HadrienGardeur (on behalf of Libranda)
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1671
+
+# Basque (Euskadi)
+
+Contributors:
+
+* https://github.com/HadrienGardeur (on behalf of Libranda)
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1670
