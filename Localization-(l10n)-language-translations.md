@@ -197,6 +197,7 @@ Pull Requests:
 Contributors:
 
 * https://github.com/HadrienGardeur (on behalf of Libranda)
+* https://github.com/sukiletxe
 
 Pull Requests:
 
