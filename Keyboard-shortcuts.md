@@ -12,6 +12,7 @@ TIP: holding the SHIFT + ALT modifier keys together while pressing enter or mous
 * `CTRL` + `F11` (`ToggleReaderFullscreen`): in reader window, toggle fullscreen
 * `CTRL` + `i` (`OpenReaderInfo`): in reader window, publication info popup modal dialog (may be used in future Thorium version for similar feature in library window)
 * `SHIFT` + `CTRL` + `i` (`OpenReaderInfoWhereAmI`): in reader window, publication info popup modal dialog with direct keyboard focus on section that displays the headings hierarchy trail and other contextual information for the current reading location, such as nearest preceding page break, as well as document index in the reading order (this is the "where am I" feature).
+* `SHIFT` + `CTRL` + `k` (`SpeakReaderInfoWhereAmI`): in reader window, this is the "where am I" feature, just as above, but only spoken via screen reader TTS thanks to an ARIA live region with assertive speech which interrupts the current narration.
 * `CTRL` + `w` (`CloseReader`): in reader window, closes the window and returns to the library view.
 * `CTRL` + `f` (`FocusSearch`): in library window, moves the keyboard focus to the search text input of local bookshelf or OPDS feed
 * `CTRL` + `f` (`FocusSearch`): in reader window, moves the keyboard focus to the publication-wide search text input
