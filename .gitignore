@@ -1,0 +1,7 @@
+.history
+dist
+release
+node_modules
+.DS_Store
+external-assets/*
+epub-test/.obsidian
