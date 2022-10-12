@@ -138,7 +138,7 @@ Pull Requests:
 
 * https://github.com/edrlab/thorium-reader/pull/1362
 
-# Chinese
+# Chinese (Simplified)
 
 Contributors:
 
@@ -151,6 +151,17 @@ Pull Requests:
 * https://github.com/edrlab/thorium-reader/pull/1271
 * https://github.com/edrlab/thorium-reader/pull/1457
 * https://github.com/edrlab/thorium-reader/pull/1665
+
+# Chinese (Traditional)
+
+Contributors:
+
+* https://github.com/ThanatosDi
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1830
+* https://github.com/edrlab/thorium-reader/pull/1835
 
 # Korean
 
