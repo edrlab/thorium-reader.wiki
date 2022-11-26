@@ -30,3 +30,5 @@ TIP: holding the SHIFT + ALT modifier keys together while pressing enter or mous
 * `CTRL` + `2` (`AudioPlayPause`): in reader window, calls the "play" or "pause" toggle commands for audio (TTS or EPUB3 Media Overlays readaloud)
 * `CTRL` + `3` (`AudioNext`): in reader window, calls the "next" command for audio (TTS or EPUB3 Media Overlays readaloud, or "forward" for audiobooks)
 * `CTRL` + `4` (`AudioStop`): in reader window, calls the "stop" command for audio (TTS or EPUB3 Media Overlays readaloud, or "pause" for audiobooks)
+* `CTRL` + `0` (`FXLZoomReset`): in reader window, resets the zoom level of fixed-layout pre-paginated EPUB documents
+* `CTRL` + `8` or `9` (`FXLZoomOut` or `FXLZoomIn`): in reader window, decreases or increases the zoom level of fixed-layout pre-paginated EPUB documents
