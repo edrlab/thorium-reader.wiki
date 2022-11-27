@@ -68,6 +68,7 @@ Pull Requests:
 
 * https://github.com/edrlab/thorium-reader/pull/1153
 * https://github.com/edrlab/thorium-reader/pull/1845
+* https://github.com/edrlab/thorium-reader/pull/1851
 
 # Italian
 
