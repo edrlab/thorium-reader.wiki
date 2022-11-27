@@ -46,6 +46,7 @@ Pull Requests:
 * https://github.com/edrlab/thorium-reader/pull/1500
 * https://github.com/edrlab/thorium-reader/pull/1640
 * https://github.com/edrlab/thorium-reader/pull/1655
+* https://github.com/edrlab/thorium-reader/pull/1857
 
 # Russian
 
