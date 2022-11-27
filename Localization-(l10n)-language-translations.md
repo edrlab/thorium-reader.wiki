@@ -93,6 +93,7 @@ Pull Requests:
 * https://github.com/edrlab/thorium-reader/pull/1099
 * https://github.com/edrlab/thorium-reader/pull/1034
 * https://github.com/edrlab/thorium-reader/pull/1661
+* https://github.com/edrlab/thorium-reader/pull/1858
 
 # Dutch
 
