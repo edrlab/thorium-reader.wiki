@@ -158,6 +158,7 @@ Pull Requests:
 * https://github.com/edrlab/thorium-reader/pull/1457
 * https://github.com/edrlab/thorium-reader/pull/1665
 * https://github.com/edrlab/thorium-reader/pull/1866
+* https://github.com/edrlab/thorium-reader/pull/1862
 
 # Chinese (Traditional)
 
