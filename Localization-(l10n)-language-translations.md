@@ -118,6 +118,7 @@ Pull Requests:
 * https://github.com/edrlab/thorium-reader/pull/957
 * https://github.com/edrlab/thorium-reader/pull/1652
 * https://github.com/edrlab/thorium-reader/pull/1668
+* https://github.com/edrlab/thorium-reader/pull/1854
 
 # German
 
