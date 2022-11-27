@@ -169,6 +169,7 @@ Pull Requests:
 
 * https://github.com/edrlab/thorium-reader/pull/1830
 * https://github.com/edrlab/thorium-reader/pull/1835
+* https://github.com/edrlab/thorium-reader/pull/1855
 
 # Korean
 
