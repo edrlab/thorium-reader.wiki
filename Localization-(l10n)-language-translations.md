@@ -33,6 +33,7 @@ Pull Requests:
 * https://github.com/edrlab/thorium-reader/pull/1141
 * https://github.com/edrlab/thorium-reader/pull/1653
 * https://github.com/edrlab/thorium-reader/pull/1672
+* https://github.com/edrlab/thorium-reader/pull/1900
 
 # Swedish
 
