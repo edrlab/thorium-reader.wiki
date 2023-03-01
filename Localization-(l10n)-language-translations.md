@@ -21,6 +21,16 @@ See Laurent's Pull Request:
 
 (in house)
 
+# Bulgarian
+
+Contributors:
+
+* https://github.com/openm1nd
+
+Pull Requests:
+
+https://github.com/edrlab/thorium-reader/pull/1914
+
 # Greek
 
 Contributors:
