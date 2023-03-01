@@ -29,7 +29,7 @@ Contributors:
 
 Pull Requests:
 
-https://github.com/edrlab/thorium-reader/pull/1914
+* https://github.com/edrlab/thorium-reader/pull/1914
 
 # Greek
 
