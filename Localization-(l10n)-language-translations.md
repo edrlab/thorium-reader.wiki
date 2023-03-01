@@ -21,6 +21,16 @@ See Laurent's Pull Request:
 
 (in house)
 
+# Greek
+
+Contributors:
+
+* https://github.com/izorba
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1909
+
 # Portuguese
 
 Contributors:
