@@ -21,6 +21,16 @@ See Laurent's Pull Request:
 
 (in house)
 
+# Croatian
+
+Contributors:
+
+* https://github.com/Celeruk
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/1956
+
 # Bulgarian
 
 Contributors:
