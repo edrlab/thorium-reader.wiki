@@ -6,6 +6,8 @@ Extended Validation (EV) Code Signing Certificate
 * Shell ENV for Electron Builder (`npm run package:mac`): `CSC_IDENTITY_AUTO_DISCOVERY` (`false`), `APPLEIDTEAM` (`327YA3JNGT`), `CSC_NAME` (`European Digital Reading Lab (327YA3JNGT)`), `APPLEID` (developer email), `APPLEIDPASS` (Apple-generated ad-hoc password, or `@keychain:xxx`)
 * _Notarization_ https://github.com/edrlab/thorium-reader/blob/390356ea03cb10ce1fd8a34567fb5659bcf1e770/scripts/notarize.js#L1-L18 and https://github.com/edrlab/thorium-reader/blob/390356ea03cb10ce1fd8a34567fb5659bcf1e770/package.json#L107-L123 and https://github.com/edrlab/thorium-reader/blob/390356ea03cb10ce1fd8a34567fb5659bcf1e770/package.json#L59
 
+CI automation https://federicoterzi.com/blog/automatic-code-signing-and-notarization-for-macos-apps-using-github-actions/
+
 # Windows
 
 * Electron Builder (`npm run package:win`) will not sign the generated `Thorium.exe` ( `CSC_IDENTITY_AUTO_DISCOVERY` is `false`), `signtool.exe` must be invoked separately as an additional manual build step https://github.com/edrlab/thorium-reader/blob/390356ea03cb10ce1fd8a34567fb5659bcf1e770/package.json#L53-L54
