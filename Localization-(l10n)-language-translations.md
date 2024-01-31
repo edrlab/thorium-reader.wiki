@@ -21,6 +21,17 @@ See Laurent's Pull Request:
 
 (in house)
 
+# Danish
+
+Contributors:
+
+* https://github.com/ddfreiling
+* https://github.com/MyGulstad
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/2064
+
 # Croatian
 
 Contributors:
