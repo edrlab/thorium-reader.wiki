@@ -16,7 +16,7 @@
 * `npm run gitdist`
 * `npm publish`
 * `git tag --list`
-* GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" git tag -a "v1.14.2" develop -m "tag v1.14.2" && git push --tags origin develop && git tag --list --format='%(refname)   %(taggerdate)'`
+* `GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" git tag -a "v1.14.2" develop -m "tag v1.14.2" && git push --tags origin develop && git tag --list --format='%(refname)   %(taggerdate)'`
 * `cd ../r2-navigator-js-dist`
 * `git tag --list`
 * `GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" git tag -a "v1.14.2" develop -m "tag v1.14.2" && git push --tags origin develop && git tag --list --format='%(refname)   %(taggerdate)'`
