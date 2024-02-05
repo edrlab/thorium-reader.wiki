@@ -14,7 +14,3 @@ Plaftorms:
 * On Windows, `npm run package:win` generates an unsigned APX (which will be signed during App Store submission), and an unsigned NSI installer (EXE).
 
 See the "Code Signing" page in this wiki for further information.
-
-LCP:
-
-The `external-assets/lcp.node` binary file (native NodeJS library) must be carefully used, the PRODUCTION version must be placed in this folder, not the DEVELOPMENT version. The EDRLab Google Drive contains a "LCP Builds" folder which contains `thorium-lcp-1.0.diff` and `thorium-lcp-1.0.diff.txt` to help create a `lcp-patch` branch (or any other name) which MUST be used instead of the `develop` branch in order to generate the production-ready Linux, Windows and MacOS build artefacts.
