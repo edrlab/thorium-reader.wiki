@@ -16,8 +16,8 @@
 * `npm run gitrev`
 * `npm run gitdist`
 * `npm publish`
-* `git tag --list`
-* `GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" git tag -a "v1.14.2" develop -m "tag v1.14.2" && git push --tags origin develop && git tag --list --format='%(refname)   %(taggerdate)'`
+* `git --no-pager tag --list`
+* `GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" git tag -a "v__VERSION__" develop -m "tag v__VERSION__" && git push --tags origin develop && git --no-pager tag --list --format='%(refname)   %(taggerdate)'`
 * `cd ../r2-xxx-js-dist` ( https://github.com/edrlab/r2-xxx-js-dist/ )
-* `git tag --list`
-* `GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" git tag -a "v1.14.2" develop -m "tag v1.14.2" && git push --tags origin develop && git tag --list --format='%(refname)   %(taggerdate)'`
+* `git --no-pager tag --list`
+* `GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" git tag -a "v__VERSION__" develop -m "tag v__VERSION__" && git push --tags origin develop && git --no-pager tag --list --format='%(refname)   %(taggerdate)'`
