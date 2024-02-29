@@ -36,13 +36,13 @@ Let's assume that the `develop` branch of package `r2-xxx-js` has evolved since 
 * make sure to use the latest dependencies (tip: `npm update r2-utils-js r2-lcp-js r2-shared-js r2-opds-js r2-streamer-js r2-navigator-js && git --no-pager diff`)
 * make sure everything builds correctly (`npm run build:all`)
 * save work locally and on the server (`develop` branch): `git commit -a -m "va.b.c" && git push` (change `va.b.c` to the actual version)
-* NPM upload: `npm run gitrev && npm run gitdist && npm publish && git tag --list`
+* NPM upload: `npm run gitrev && npm run gitdist && npm publish && git --no-pager tag --list`
 * create a release tag:
 ```
 GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" \
 git tag -a "va.b.c" develop -m "tag va.b.c" \
 && git push --tags origin develop \
-&& git tag --list --format='%(refname)   %(taggerdate)'
+&& git --no-pager tag --list --format='%(refname)   %(taggerdate)'
 ```
 * move into the "dist" folder: `cd ../r2-xxx-js-dist && git tag --list`, and redo the release tag command (above bullet point)
 
