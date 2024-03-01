@@ -21,6 +21,16 @@ See Laurent's Pull Request:
 
 (in house)
 
+# Slovenian
+
+Contributors:
+
+* Marko Hercog (Beletrina)
+
+Pull Requests:
+
+* https://github.com/edrlab/thorium-reader/pull/2071
+
 # Danish
 
 Contributors:
