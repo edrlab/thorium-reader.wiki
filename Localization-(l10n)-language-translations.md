@@ -13,6 +13,35 @@ See Laurent's Pull Request:
 
 * https://github.com/edrlab/thorium-reader/pull/1371
 
+# 25 Languages:
+
+* (en) English
+* (fr) Français (French)
+* (fi) Suomi (Finish)
+* (de) Deutsch (German)
+* (es) Español (Spanish)
+* (nl) Nederlands (Dutch)
+* (ja) 日本語 (Japanese)
+* (ka) ქართული (Georgian)
+* (lt) Lietuvių (Lithuanian)
+* (pt-BR) Português Brasileiro (Portuguese - Brazil)
+* (pt-PT) Português (Portuguese - Portugal)
+* (zh-CN) 中文 - 中國/国 (Chinese trad.)
+* (zh-TW) 中文 - 台湾/灣 (Chinese simp.)
+* (it) Italiano (Italian)
+* (ru) Русский (Russian)
+* (ko) 한국어 (Korean)
+* (sv) Svenska (Swedish)
+* (ca) Catalan
+* (gl) Galician
+* (eu) Euskadi (Basque)
+* (el) ελληνικός (Greek)
+* (bg) български (Bulgarian)
+* (hr) Hrvatski (Croatian)
+* (da) Dansk (Danish)
+* (sl) Slovenščina (Slovene)
+
+
 # English
 
 (in house)
