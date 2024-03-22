@@ -4,6 +4,14 @@ Extended Validation (EV) Code Signing Certificate
 
 TIP: `xattr -l /Applications/Thorium.app` + `xattr -dr com.apple.quarantine /Applications/Thorium.app`
 
+syspolicy_check distribution release/mac/Thorium.app
+
+spctl -a -vvv -t open --context context:primary-signature release/Thorium-2.4.0.dmg
+spctl -a -vvv -t install release/Thorium-2.4.0.dmg
+
+codesign -dv --verbose=4 release/Thorium-2.4.0.dmg
+codesign -dv --verbose=4 release/mac/Thorium.app
+
 * https://developer.apple.com/account/resources/certificates/list
 * Shell ENV for Electron Builder (`npm run package:mac`): `CSC_IDENTITY_AUTO_DISCOVERY` (`false`), `APPLEIDTEAM` (`327YA3JNGT`), `CSC_NAME` (`European Digital Reading Lab (327YA3JNGT)`), `APPLEID` (developer email), `APPLEIDPASS` (Apple-generated ad-hoc password, or `@keychain:xxx`)
 * _Notarization_ https://github.com/edrlab/thorium-reader/blob/390356ea03cb10ce1fd8a34567fb5659bcf1e770/scripts/notarize.js#L1-L18 and https://github.com/edrlab/thorium-reader/blob/390356ea03cb10ce1fd8a34567fb5659bcf1e770/package.json#L107-L123 and https://github.com/edrlab/thorium-reader/blob/390356ea03cb10ce1fd8a34567fb5659bcf1e770/package.json#L59
