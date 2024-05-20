@@ -1,5 +1,14 @@
 # Tooling
+## GitLocalize 
+Since May 2024, localization has been eased by the use of GitLocalized, a simple translation tool. As usual, the English locale is the reference. 
 
+Please go to [https://gitlocalize.com/repo/9626](https://gitlocalize.com/repo/9626) and Sign in with Github. Then, send us your GitHub ID so we can add you as a "translator". If a translation already exists and has a moderator, make sure you contact her or him as she or he will be responsible for validating any change you propose. If no translation already exist or a moderator has not been already named, please contact us.
+
+Choose your preferred language and open the JSON file in the interface. On the left side, you'll see English labels, and on the right, translated labels. Please check the existing translations. News labels will be blank in the right cells; please fill them in. There is a "comments" feature if a discussion is required on certain terms.
+
+When it is done, please Create a Review Request (top yellow button).
+
+## Old way
 https://github.com/edrlab/thorium-reader/tree/develop/src/resources/locales
 
 * `npm run i18n-sort` => ensure locales JSON files are "canonical" (sorted keys, consistent indentation and trailing line break)
