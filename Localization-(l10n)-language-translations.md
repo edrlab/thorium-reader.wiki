@@ -1,4 +1,7 @@
 # Tooling
+
+For issues related to localisation, flag @gautierchomel in the comments.
+
 ## GitLocalize 
 Since May 2024, localization has been eased by the use of GitLocalized, a simple translation tool. As usual, the English locale is the reference. 
 
