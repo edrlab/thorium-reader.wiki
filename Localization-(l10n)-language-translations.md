@@ -2,14 +2,17 @@
 
 For issues related to localisation, flag @gautierchomel in the comments.
 
-## GitLocalize 
-Since May 2024, localization has been eased by the use of GitLocalized, a simple translation tool. As usual, the English locale is the reference. 
+## weblate
+ Since february 2025 we use Weblate: https://hosted.weblate.org/projects/thorium-reader/
 
-Please go to [https://gitlocalize.com/repo/9626](https://gitlocalize.com/repo/9626) and Sign in with Github. Then, send us your GitHub ID so we can add you as a "translator". If a translation already exists and has a moderator, make sure you contact her or him as she or he will be responsible for validating any change you propose. If no translation already exist or a moderator has not been already named, please contact us.
+## GitLocalize (Not used anymore)
+From May 2024 to February 2025 we used, GitLocalized, a simple translation tool. 
+
+<!-- Please go to [https://gitlocalize.com/repo/9626](https://gitlocalize.com/repo/9626) and Sign in with Github. Then, send us your GitHub ID so we can add you as a "translator". If a translation already exists and has a moderator, make sure you contact her or him as she or he will be responsible for validating any change you propose. If no translation already exist or a moderator has not been already named, please contact us.
 
 Choose your preferred language and open the JSON file in the interface. On the left side, you'll see English labels, and on the right, translated labels. Please check the existing translations. News labels will be blank in the right cells; please fill them in. There is a "comments" feature if a discussion is required on certain terms.
 
-When it is done, please Create a Review Request (top yellow button).
+When it is done, please Create a Review Request (top yellow button). -->
 
 ## Old way
 https://github.com/edrlab/thorium-reader/tree/develop/src/resources/locales
