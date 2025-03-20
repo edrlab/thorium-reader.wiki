@@ -1,3 +1,7 @@
+Updated localisation information can be found on the [localisation, contributing, support webpage](https://thorium.edrlab.org/en/th3/800_collaborating/802_localizing/).
+
+The following content is legacy. 
+
 # Tooling
 
 For issues related to localisation, flag @gautierchomel in the comments.
