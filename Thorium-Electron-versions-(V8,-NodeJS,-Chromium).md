@@ -8,6 +8,7 @@ that supports 10.15.
 * https://github.com/electron/electron/blob/main/README.md#platform-support
 * https://www.electronjs.org/blog/windows-7-to-8-1-deprecation-notice
 
+Release train:
 
 * Thorium v3.1.0 => Electron v34 ( https://github.com/edrlab/thorium-reader/blob/v3.1.0/package.json#L380 ) => V8 v13, Node v20, Chromium v132 ( https://github.com/electron/electron/releases/tag/v34.0.0 )
 * Thorium v3.0.0 => Electron v30 ( https://github.com/edrlab/thorium-reader/blob/v3.0.0/package.json#L375 ) => V8 v12, Node v20, Chromium v124 ( https://github.com/electron/electron/releases/tag/v30.0.0 )
