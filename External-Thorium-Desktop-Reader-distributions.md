@@ -11,5 +11,7 @@ Warning: these distributions are not owned/maintained by EDRLab:
 * AUR: https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h=thorium-bin
 * AUR: https://snapcraft.io/install/thorium-reader-snap/arch
 * AUR: https://aur.archlinux.org/packages/thorium-reader
+* AUR: https://aur.archlinux.org/packages/thorium-reader-bin
+* AUR: https://aur.archlinux.org/packages/thorium-reader-git
 * NULL FlatPack: https://flathub.org/en-GB/apps/search?q=thorium
 * NULL Chocolatey: https://community.chocolatey.org/packages?q=thorium
