@@ -5,6 +5,7 @@ Extended Validation (EV) Code Signing Certificate
 TIPS:
 
 * `xattr -l /Applications/Thorium.app` + `xattr -dr com.apple.quarantine /Applications/Thorium.app`
+* `security find-identity -v -p codesigning`
 * `syspolicy_check distribution release/mac/Thorium.app`
 * `spctl -a -vvv -t open --context context:primary-signature release/Thorium-2.4.0.dmg`
 * `spctl -a -vvv -t install release/Thorium-2.4.0.dmg`
