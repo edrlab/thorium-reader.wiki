@@ -5,12 +5,12 @@ Extended Validation (EV) Code Signing Certificate
 TIPS:
 
 * `xattr -l /Applications/Thorium.app` + `xattr -dr com.apple.quarantine /Applications/Thorium.app`
-* `security find-identity -v -p codesigning`
-* `syspolicy_check distribution release/mac/Thorium.app`
-* `spctl -a -vvv -t open --context context:primary-signature release/Thorium-2.4.0.dmg`
-* `spctl -a -vvv -t install release/Thorium-2.4.0.dmg`
-* `codesign -dv --verbose=4 release/Thorium-2.4.0.dmg`
-* `codesign -dv --verbose=4 release/mac/Thorium.app`
+* `security find-identity -v -p codesigning` (`security find-identity` or `security find-identity login.keychain`, to troubleshoot: `security list-keychains` and `security unlock-keychain ~/Library/Keychains/login.keychain` (readline prompt) or `security unlock-keychain -p "PASS" ~/Library/Keychains/login.keychain`)
+* `syspolicy_check distribution ./release/mac-arm64/Thorium.app` ==> "App passed all pre-distribution checks and is ready for distribution."
+* `spctl -a -vvv -t install ./release/mac-arm64/Thorium.app` or `spctl -a -vvv -t open --context context:primary-signature ./release/mac-arm64/Thorium.app` ==> "./release/mac-arm64/Thorium.app: accepted ---- source=Notarized Developer ID ---- override=security disabled ---- origin=Developer ID Application: European Digital Reading Lab (327YA3JNGT)"
+* `spctl -a -vvv -t install ./release/Thorium-3.4.0-arm64.dmg` or `spctl -a -vvv -t open --context context:primary-signature ./release/Thorium-3.4.0-arm64.dmg` ==> "./release/Thorium-3.4.0-arm64.dmg: accepted ---- source=Unnotarized Developer ID ---- override=security disabled ---- origin=Developer ID Application: European Digital Reading Lab (327YA3JNGT)"
+* `codesign -dv --verbose=4 ./release/mac-arm64/Thorium.app`
+* `codesign -dv --verbose=4 ./release/Thorium-3.4.0-arm64.dmg`
 
 * https://developer.apple.com/account/resources/certificates/list
 * Shell ENV for Electron Builder (`npm run package:mac`): `CSC_IDENTITY_AUTO_DISCOVERY` (`false`), `APPLEIDTEAM` (`327YA3JNGT`), `CSC_NAME` (`European Digital Reading Lab (327YA3JNGT)`), `APPLEID` (developer email), `APPLEIDPASS` (Apple-generated ad-hoc password, or `@keychain:xxx`)
