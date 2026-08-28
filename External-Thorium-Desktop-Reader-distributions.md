@@ -1,6 +1,6 @@
 Warning: these distributions are not owned/maintained by EDRLab:
 
-
+* WAPT: https://wapt.tranquil.it/store/en/tis-thorium-reader
 * HomeBrew: https://github.com/Homebrew/homebrew-cask/blob/master/Casks/t/thorium.rb ( https://formulae.brew.sh/cask/thorium )
 * WinGet: https://github.com/Microsoft/winget-pkgs/blob/master/manifests/e/EDRLab/Thorium/3.3.0/EDRLab.Thorium.installer.yaml
 * WinGet: https://winget.run/pkg/EDRLab/Thorium
