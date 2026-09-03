@@ -12,3 +12,4 @@ Warning: these distributions are not owned/maintained by EDRLab:
 * AUR: https://aur.archlinux.org/packages/thorium-reader-git
 * FlatPack (NOTHING SO FAR): https://flathub.org/en-GB/apps/search?q=thorium
 * Scoop https://github.com/ScoopInstaller/Extras/blob/master/bucket/thorium-reader.json
+* NIX https://github.com/NixOS/nixpkgs/blob/nixpkgs-unstable/pkgs/by-name/th/thorium-reader/package.nix
